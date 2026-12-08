@@ -1,0 +1,20 @@
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Large files: committed as .csv.gz / .psv.gz instead
+silver/*.csv
+bronze/india/aishe_colleges_india.psv
+bronze/india/aishe_standalone_india.psv
+bronze/india/india_web_research_results_2026-11-25.csv
+bronze/india/india_web_research_results_2026-11-26_with_retry.csv
+bronze/india/site_results_retry_2026-11-26.csv
+bronze/usa/usa_email_pass2_2026-11-26.csv
+bronze/usa/usa_institutions_colab_2026-11-26.csv
+
+# Large gold outputs: rebuilt by `make build`
+# (the same 76,618 rows ship gzipped in mcp_server/data/)
+gold/centralized_institutions_india_usa.csv
+gold/india_institutions_final.csv

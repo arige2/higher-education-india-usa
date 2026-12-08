@@ -1,0 +1,785 @@
+stateName|stateCode|stateLgd|districtName|distCode|lgdDistCode
+Andaman and Nicobar Islands|35|35|Nicobars|638|603
+Andaman and Nicobar Islands|35|35|North and Middle Andaman|639|632
+Andaman and Nicobar Islands|35|35|South Andamans|640|602
+Andhra Pradesh|28|28|Alluri Sitharama Raju|761|745
+Andhra Pradesh|28|28|Anakapalli|758|744
+Andhra Pradesh|28|28|Ananthapuramu|553|502
+Andhra Pradesh|28|28|Annamayya|749|753
+Andhra Pradesh|28|28|Bapatla|752|750
+Andhra Pradesh|28|28|Chittoor|554|503
+Andhra Pradesh|28|28|Dr. B.R. Ambedkar Konaseema|755|747
+Andhra Pradesh|28|28|East Godavari|545|505
+Andhra Pradesh|28|28|Eluru|757|748
+Andhra Pradesh|28|28|Guntur|548|506
+Andhra Pradesh|28|28|Kakinada|748|746
+Andhra Pradesh|28|28|Krishna|547|510
+Andhra Pradesh|28|28|Kurnool|552|511
+Andhra Pradesh|28|28|Markapuram|790|790
+Andhra Pradesh|28|28|NTR|759|749
+Andhra Pradesh|28|28|Nandyal|754|755
+Andhra Pradesh|28|28|Palnadu|756|751
+Andhra Pradesh|28|28|Parvathipuram Manyam|750|743
+Andhra Pradesh|28|28|Polavaram|791|791
+Andhra Pradesh|28|28|Prakasam|549|517
+Andhra Pradesh|28|28|Sri Potti Sriramulu Nellore|550|515
+Andhra Pradesh|28|28|Sri Sathya Sai|753|754
+Andhra Pradesh|28|28|Srikakulam|542|519
+Andhra Pradesh|28|28|Tirupati|751|752
+Andhra Pradesh|28|28|Visakhapatnam|544|520
+Andhra Pradesh|28|28|Vizianagaram|543|521
+Andhra Pradesh|28|28|West Godavari|546|523
+Andhra Pradesh|28|28|Y.S.R. Kadapa|551|504
+Arunachal Pradesh|12|12|Anjaw|260|628
+Arunachal Pradesh|12|12|Bichom|787|787
+Arunachal Pradesh|12|12|Changlang|253|229
+Arunachal Pradesh|12|12|Dibang Valley|257|230
+Arunachal Pradesh|12|12|East Kameng|247|231
+Arunachal Pradesh|12|12|East Siang|251|232
+Arunachal Pradesh|12|12|Kamle|718|718
+Arunachal Pradesh|12|12|Keyi Panyor|786|786
+Arunachal Pradesh|12|12|Kra Daadi|697|677
+Arunachal Pradesh|12|12|Kurung Kumey|256|233
+Arunachal Pradesh|12|12|Leparada|721|724
+Arunachal Pradesh|12|12|Lohit|259|234
+Arunachal Pradesh|12|12|Longding|647|666
+Arunachal Pradesh|12|12|Lower Dibang Valley|258|235
+Arunachal Pradesh|12|12|Lower Siang|719|719
+Arunachal Pradesh|12|12|Lower Subansiri|255|236
+Arunachal Pradesh|12|12|Namsai|698|678
+Arunachal Pradesh|12|12|PAKKE KESSANG|720|723
+Arunachal Pradesh|12|12|Papum Pare|248|237
+Arunachal Pradesh|12|12|SHI YOMI|722|725
+Arunachal Pradesh|12|12|Siang|699|679
+Arunachal Pradesh|12|12|Tawang|245|238
+Arunachal Pradesh|12|12|Tirap|254|239
+Arunachal Pradesh|12|12|Upper Siang|252|240
+Arunachal Pradesh|12|12|Upper Subansiri|249|241
+Arunachal Pradesh|12|12|West Kameng|246|242
+Arunachal Pradesh|12|12|West Siang|250|243
+Assam|18|18|Bajali|739|739
+Assam|18|18|Baksa|324|616
+Assam|18|18|Barpeta|303|280
+Assam|18|18|Biswanath|700|705
+Assam|18|18|Bongaigaon|319|281
+Assam|18|18|Cachar|316|282
+Assam|18|18|Charaideo|701|708
+Assam|18|18|Chirang|320|612
+Assam|18|18|Darrang|325|283
+Assam|18|18|Dhemaji|308|284
+Assam|18|18|Dhubri|301|285
+Assam|18|18|Dibrugarh|310|286
+Assam|18|18|Dima Hasao|315|299
+Assam|18|18|Goalpara|302|287
+Assam|18|18|Golaghat|313|288
+Assam|18|18|Hailakandi|318|289
+Assam|18|18|Hojai|702|709
+Assam|18|18|Jorhat|312|290
+Assam|18|18|Kamrup|321|291
+Assam|18|18|Kamrup Metro|322|618
+Assam|18|18|Karbi Anglong|314|292
+Assam|18|18|Kokrajhar|300|294
+Assam|18|18|Lakhimpur|307|295
+Assam|18|18|Majuli|703|706
+Assam|18|18|Marigaon|304|296
+Assam|18|18|Nagaon|305|297
+Assam|18|18|Nalbari|323|298
+Assam|18|18|Sivasagar|311|300
+Assam|18|18|Sonitpur|306|301
+Assam|18|18|South Salmara Mancachar|704|707
+Assam|18|18|Sribhumi|317|293
+Assam|18|18|Tamulpur|763|756
+Assam|18|18|Tinsukia|309|302
+Assam|18|18|Udalguri|326|617
+Assam|18|18|West Karbi Anglong|705|710
+Bihar|10|10|Araria|209|188
+Bihar|10|10|Arwal|240|611
+Bihar|10|10|Aurangabad|235|189
+Bihar|10|10|Banka|225|190
+Bihar|10|10|Begusarai|222|191
+Bihar|10|10|Bhagalpur|224|192
+Bihar|10|10|Bhojpur|231|193
+Bihar|10|10|Buxar|232|194
+Bihar|10|10|Darbhanga|215|195
+Bihar|10|10|Gaya|236|196
+Bihar|10|10|Gopalganj|217|197
+Bihar|10|10|Jamui|238|198
+Bihar|10|10|Jehanabad|239|199
+Bihar|10|10|Kaimur (Bhabua)|233|200
+Bihar|10|10|Katihar|212|201
+Bihar|10|10|Khagaria|223|202
+Bihar|10|10|Kishanganj|210|203
+Bihar|10|10|Lakhisarai|227|204
+Bihar|10|10|Madhepura|213|205
+Bihar|10|10|Madhubani|207|206
+Bihar|10|10|Munger|226|207
+Bihar|10|10|Muzaffarpur|216|208
+Bihar|10|10|Nalanda|229|209
+Bihar|10|10|Nawada|237|210
+Bihar|10|10|Pashchim Champaran|203|211
+Bihar|10|10|Patna|230|212
+Bihar|10|10|Purbi Champaran|204|213
+Bihar|10|10|Purnia|211|214
+Bihar|10|10|Rohtas|234|215
+Bihar|10|10|Saharsa|214|216
+Bihar|10|10|Samastipur|221|217
+Bihar|10|10|Saran|219|218
+Bihar|10|10|Sheikhpura|228|219
+Bihar|10|10|Sheohar|205|220
+Bihar|10|10|Sitamarhi|206|221
+Bihar|10|10|Siwan|218|222
+Bihar|10|10|Supaul|208|223
+Bihar|10|10|Vaishali|220|224
+Chandigarh|04|4|Chandigarh|055|44
+Chhattisgarh|22|22|Balod|656|646
+Chhattisgarh|22|22|Balodabazar-Bhatapara|657|644
+Chhattisgarh|22|22|Balrampur-Ramanujganj|659|649
+Chhattisgarh|22|22|Bastar|414|374
+Chhattisgarh|22|22|Bemetara|658|650
+Chhattisgarh|22|22|Bijapur|417|636
+Chhattisgarh|22|22|Bilaspur|406|375
+Chhattisgarh|22|22|Dakshin Bastar Dantewada|416|376
+Chhattisgarh|22|22|Dhamtari|412|377
+Chhattisgarh|22|22|Durg|409|378
+Chhattisgarh|22|22|Gariyaband|660|645
+Chhattisgarh|22|22|Gaurela-Pendra-Marwahi|734|734
+Chhattisgarh|22|22|Janjgir-Champa|405|379
+Chhattisgarh|22|22|Jashpur|402|380
+Chhattisgarh|22|22|Kabeerdham|407|382
+Chhattisgarh|22|22|Khairagarh-Chhuikhadan-Gandai|745|759
+Chhattisgarh|22|22|Kondagaon|661|643
+Chhattisgarh|22|22|Korba|404|383
+Chhattisgarh|22|22|Korea|400|384
+Chhattisgarh|22|22|Mahasamund|411|385
+Chhattisgarh|22|22|Manendragarh-Chirmiri-Bharatpur(M C B)|743|760
+Chhattisgarh|22|22|Mohla-Manpur-Ambagarh Chouki|744|761
+Chhattisgarh|22|22|Mungeli|662|647
+Chhattisgarh|22|22|Narayanpur|415|637
+Chhattisgarh|22|22|Raigarh|403|386
+Chhattisgarh|22|22|Raipur|410|387
+Chhattisgarh|22|22|Rajnandgaon|408|388
+Chhattisgarh|22|22|Sakti|746|762
+Chhattisgarh|22|22|Sarangarh-Bilaigarh|747|763
+Chhattisgarh|22|22|Sukma|664|642
+Chhattisgarh|22|22|Surajpur|663|648
+Chhattisgarh|22|22|Surguja|401|389
+Chhattisgarh|22|22|Uttar Bastar Kanker|413|381
+Delhi|07|7|Central|095|77
+Delhi|07|7|Central North|796|796
+Delhi|07|7|East|093|78
+Delhi|07|7|New Delhi|094|79
+Delhi|07|7|North|091|80
+Delhi|07|7|North East|092|81
+Delhi|07|7|North West|090|82
+Delhi|07|7|Old Delhi|795|795
+Delhi|07|7|Outer North|794|794
+Delhi|07|7|South|098|83
+Delhi|07|7|South East|675|670
+Delhi|07|7|South West|097|84
+Delhi|07|7|West|096|85
+Goa|30|30|Kushavati|793|793
+Goa|30|30|North Goa|585|551
+Goa|30|30|South Goa|586|552
+Gujarat|24|24|Ahmedabad|474|438
+Gujarat|24|24|Amreli|480|439
+Gujarat|24|24|Anand|482|440
+Gujarat|24|24|Arvalli|666|672
+Gujarat|24|24|Banas Kantha|469|441
+Gujarat|24|24|Bharuch|488|442
+Gujarat|24|24|Bhavnagar|481|443
+Gujarat|24|24|Botad|667|676
+Gujarat|24|24|Chhotaudepur|668|668
+Gujarat|24|24|Dahod|485|445
+Gujarat|24|24|Dangs|489|444
+Gujarat|24|24|Devbhumi Dwarka|669|674
+Gujarat|24|24|Gandhinagar|473|446
+Gujarat|24|24|Gir Somnath|670|675
+Gujarat|24|24|Jamnagar|477|447
+Gujarat|24|24|Junagadh|479|448
+Gujarat|24|24|Kachchh|468|449
+Gujarat|24|24|Kheda|483|450
+Gujarat|24|24|Mahesana|471|451
+Gujarat|24|24|Mahisagar|671|669
+Gujarat|24|24|Morbi|672|673
+Gujarat|24|24|Narmada|487|452
+Gujarat|24|24|Navsari|490|453
+Gujarat|24|24|Panch Mahals|484|454
+Gujarat|24|24|Patan|470|455
+Gujarat|24|24|Porbandar|478|456
+Gujarat|24|24|Rajkot|476|457
+Gujarat|24|24|Sabar Kantha|472|458
+Gujarat|24|24|Surat|492|459
+Gujarat|24|24|Surendranagar|475|460
+Gujarat|24|24|Tapi|493|641
+Gujarat|24|24|Vadodara|486|461
+Gujarat|24|24|Valsad|491|462
+Gujarat|24|24|Vav-Tharad|789|789
+Haryana|06|6|Ambala|070|58
+Haryana|06|6|Bhiwani|081|59
+Haryana|06|6|Charkhi Dadri|706|701
+Haryana|06|6|Faridabad|088|60
+Haryana|06|6|Fatehabad|078|61
+Haryana|06|6|Gurugram|086|62
+Haryana|06|6|Hansi|792|792
+Haryana|06|6|Hisar|080|63
+Haryana|06|6|Jhajjar|083|64
+Haryana|06|6|Jind|077|65
+Haryana|06|6|Kaithal|073|66
+Haryana|06|6|Karnal|074|67
+Haryana|06|6|Kurukshetra|072|68
+Haryana|06|6|Mahendragarh|084|69
+Haryana|06|6|Nuh|087|604
+Haryana|06|6|Palwal|089|619
+Haryana|06|6|Panchkula|069|70
+Haryana|06|6|Panipat|075|71
+Haryana|06|6|Rewari|085|72
+Haryana|06|6|Rohtak|082|73
+Haryana|06|6|Sirsa|079|74
+Haryana|06|6|Sonipat|076|75
+Haryana|06|6|Yamunanagar|071|76
+Himachal Pradesh|02|2|Bilaspur|030|15
+Himachal Pradesh|02|2|Chamba|023|16
+Himachal Pradesh|02|2|Hamirpur|028|17
+Himachal Pradesh|02|2|Kangra|024|18
+Himachal Pradesh|02|2|Kinnaur|034|19
+Himachal Pradesh|02|2|Kullu|026|20
+Himachal Pradesh|02|2|Lahaul And Spiti|025|21
+Himachal Pradesh|02|2|Mandi|027|22
+Himachal Pradesh|02|2|Shimla|033|23
+Himachal Pradesh|02|2|Sirmaur|032|24
+Himachal Pradesh|02|2|Solan|031|25
+Himachal Pradesh|02|2|Una|029|26
+Jammu and Kashmir|01|1|Anantnag|014|1
+Jammu and Kashmir|01|1|Bandipora|009|623
+Jammu and Kashmir|01|1|Baramulla|008|3
+Jammu and Kashmir|01|1|Budgam|002|2
+Jammu and Kashmir|01|1|Doda|016|4
+Jammu and Kashmir|01|1|Ganderbal|011|626
+Jammu and Kashmir|01|1|Jammu|021|5
+Jammu and Kashmir|01|1|Kathua|007|7
+Jammu and Kashmir|01|1|Kishtwar|018|620
+Jammu and Kashmir|01|1|Kulgam|015|622
+Jammu and Kashmir|01|1|Kupwara|001|8
+Jammu and Kashmir|01|1|Poonch|005|10
+Jammu and Kashmir|01|1|Pulwama|012|11
+Jammu and Kashmir|01|1|Rajouri|006|12
+Jammu and Kashmir|01|1|Ramban|017|621
+Jammu and Kashmir|01|1|Reasi|020|627
+Jammu and Kashmir|01|1|Samba|022|624
+Jammu and Kashmir|01|1|Shopian|013|625
+Jammu and Kashmir|01|1|Srinagar|010|13
+Jammu and Kashmir|01|1|Udhampur|019|14
+Jharkhand|20|20|Bokaro|355|322
+Jharkhand|20|20|Chatra|347|323
+Jharkhand|20|20|Deoghar|350|324
+Jharkhand|20|20|Dhanbad|354|325
+Jharkhand|20|20|Dumka|362|326
+Jharkhand|20|20|East Singhbum|357|327
+Jharkhand|20|20|Garhwa|346|328
+Jharkhand|20|20|Giridih|349|329
+Jharkhand|20|20|Godda|351|330
+Jharkhand|20|20|Gumla|366|331
+Jharkhand|20|20|Hazaribagh|360|332
+Jharkhand|20|20|Jamtara|363|333
+Jharkhand|20|20|Khunti|365|606
+Jharkhand|20|20|Koderma|348|334
+Jharkhand|20|20|Latehar|359|335
+Jharkhand|20|20|Lohardaga|356|336
+Jharkhand|20|20|Pakur|353|337
+Jharkhand|20|20|Palamu|358|338
+Jharkhand|20|20|Ramgarh|361|607
+Jharkhand|20|20|Ranchi|364|339
+Jharkhand|20|20|Sahebganj|352|340
+Jharkhand|20|20|Saraikela Kharsawan|369|341
+Jharkhand|20|20|Simdega|367|342
+Jharkhand|20|20|West Singhbhum|368|343
+Karnataka|29|29|Bagalkote|556|524
+Karnataka|29|29|Ballari|565|528
+Karnataka|29|29|Belagavi|555|527
+Karnataka|29|29|Bengaluru Rural|583|526
+Karnataka|29|29|Bengaluru South|584|631
+Karnataka|29|29|Bengaluru Urban|572|525
+Karnataka|29|29|Bidar|558|529
+Karnataka|29|29|Chamarajanagar|578|531
+Karnataka|29|29|Chikkaballapura|582|630
+Karnataka|29|29|Chikkamagaluru|570|532
+Karnataka|29|29|Chitradurga|566|533
+Karnataka|29|29|Dakshina Kannada|575|534
+Karnataka|29|29|Davanagere|567|535
+Karnataka|29|29|Dharwad|562|536
+Karnataka|29|29|Gadag|561|537
+Karnataka|29|29|Hassan|574|539
+Karnataka|29|29|Haveri|564|540
+Karnataka|29|29|Kalaburagi|579|538
+Karnataka|29|29|Kodagu|576|541
+Karnataka|29|29|Kolar|581|542
+Karnataka|29|29|Koppal|560|543
+Karnataka|29|29|Mandya|573|544
+Karnataka|29|29|Mysuru|577|545
+Karnataka|29|29|Raichur|559|546
+Karnataka|29|29|Shivamogga|568|547
+Karnataka|29|29|Tumakuru|571|548
+Karnataka|29|29|Udupi|569|549
+Karnataka|29|29|Uttara Kannada|563|550
+Karnataka|29|29|Vijayanagara|738|738
+Karnataka|29|29|Vijayapura|557|530
+Karnataka|29|29|Yadgir|580|635
+Kerala|32|32|Alappuzha|598|554
+Kerala|32|32|Ernakulam|595|555
+Kerala|32|32|Idukki|596|556
+Kerala|32|32|Kannur|589|557
+Kerala|32|32|Kasaragod|588|558
+Kerala|32|32|Kollam|600|559
+Kerala|32|32|Kottayam|597|560
+Kerala|32|32|Kozhikode|591|561
+Kerala|32|32|Malappuram|592|562
+Kerala|32|32|Palakkad|593|563
+Kerala|32|32|Pathanamthitta|599|564
+Kerala|32|32|Thiruvananthapuram|601|565
+Kerala|32|32|Thrissur|594|566
+Kerala|32|32|Wayanad|590|567
+Ladakh|37|37|Kargil|004|6
+Ladakh|37|37|Leh Ladakh|003|9
+Lakshadweep|31|31|Lakshadweep District|587|553
+Madhya Pradesh|23|23|Agar-Malwa|665|667
+Madhya Pradesh|23|23|Alirajpur|465|639
+Madhya Pradesh|23|23|Anuppur|461|390
+Madhya Pradesh|23|23|Ashoknagar|459|391
+Madhya Pradesh|23|23|Balaghat|457|392
+Madhya Pradesh|23|23|Barwani|441|393
+Madhya Pradesh|23|23|Betul|447|394
+Madhya Pradesh|23|23|Bhind|420|395
+Madhya Pradesh|23|23|Bhopal|444|396
+Madhya Pradesh|23|23|Burhanpur|467|397
+Madhya Pradesh|23|23|Chhatarpur|425|398
+Madhya Pradesh|23|23|Chhindwara|455|399
+Madhya Pradesh|23|23|Damoh|428|400
+Madhya Pradesh|23|23|Datia|422|401
+Madhya Pradesh|23|23|Dewas|437|402
+Madhya Pradesh|23|23|Dhar|438|403
+Madhya Pradesh|23|23|Dindori|453|404
+Madhya Pradesh|23|23|Guna|458|406
+Madhya Pradesh|23|23|Gwalior|421|407
+Madhya Pradesh|23|23|Harda|448|408
+Madhya Pradesh|23|23|Indore|439|410
+Madhya Pradesh|23|23|Jabalpur|451|411
+Madhya Pradesh|23|23|Jhabua|464|412
+Madhya Pradesh|23|23|Katni|450|413
+Madhya Pradesh|23|23|Khandwa (East Nimar)|466|405
+Madhya Pradesh|23|23|Khargone (West Nimar)|440|414
+Madhya Pradesh|23|23|Maihar|784|784
+Madhya Pradesh|23|23|Mandla|454|415
+Madhya Pradesh|23|23|Mandsaur|433|416
+Madhya Pradesh|23|23|Mauganj|766|766
+Madhya Pradesh|23|23|Morena|419|417
+Madhya Pradesh|23|23|Narmadapuram|449|409
+Madhya Pradesh|23|23|Narsimhapur|452|418
+Madhya Pradesh|23|23|Neemuch|432|419
+Madhya Pradesh|23|23|Niwari|723|722
+Madhya Pradesh|23|23|Pandhurna|785|785
+Madhya Pradesh|23|23|Panna|426|420
+Madhya Pradesh|23|23|Raisen|446|421
+Madhya Pradesh|23|23|Rajgarh|442|422
+Madhya Pradesh|23|23|Ratlam|434|423
+Madhya Pradesh|23|23|Rewa|430|424
+Madhya Pradesh|23|23|Sagar|427|425
+Madhya Pradesh|23|23|Satna|429|426
+Madhya Pradesh|23|23|Sehore|445|427
+Madhya Pradesh|23|23|Seoni|456|428
+Madhya Pradesh|23|23|Shahdol|460|429
+Madhya Pradesh|23|23|Shajapur|436|430
+Madhya Pradesh|23|23|Sheopur|418|431
+Madhya Pradesh|23|23|Shivpuri|423|432
+Madhya Pradesh|23|23|Sidhi|462|433
+Madhya Pradesh|23|23|Singrauli|463|638
+Madhya Pradesh|23|23|Tikamgarh|424|434
+Madhya Pradesh|23|23|Ujjain|435|435
+Madhya Pradesh|23|23|Umaria|431|436
+Madhya Pradesh|23|23|Vidisha|443|437
+Maharashtra|27|27|Ahilyanagar|522|466
+Maharashtra|27|27|Akola|501|467
+Maharashtra|27|27|Amravati|503|468
+Maharashtra|27|27|Beed|523|470
+Maharashtra|27|27|Bhandara|506|471
+Maharashtra|27|27|Buldhana|500|472
+Maharashtra|27|27|Chandrapur|509|473
+Maharashtra|27|27|Chhatrapati Sambhajinagar|515|469
+Maharashtra|27|27|Dharashiv|525|488
+Maharashtra|27|27|Dhule|498|474
+Maharashtra|27|27|Gadchiroli|508|475
+Maharashtra|27|27|Gondia|507|476
+Maharashtra|27|27|Hingoli|512|477
+Maharashtra|27|27|Jalgaon|499|478
+Maharashtra|27|27|Jalna|514|479
+Maharashtra|27|27|Kolhapur|530|480
+Maharashtra|27|27|Latur|524|481
+Maharashtra|27|27|Mumbai|519|482
+Maharashtra|27|27|Mumbai Suburban|518|483
+Maharashtra|27|27|Nagpur|505|484
+Maharashtra|27|27|Nanded|511|485
+Maharashtra|27|27|Nandurbar|497|486
+Maharashtra|27|27|Nashik|516|487
+Maharashtra|27|27|Palghar|673|665
+Maharashtra|27|27|Parbhani|513|489
+Maharashtra|27|27|Pune|521|490
+Maharashtra|27|27|Raigad|520|491
+Maharashtra|27|27|Ratnagiri|528|492
+Maharashtra|27|27|Sangli|531|493
+Maharashtra|27|27|Satara|527|494
+Maharashtra|27|27|Sindhudurg|529|495
+Maharashtra|27|27|Solapur|526|496
+Maharashtra|27|27|Thane|517|497
+Maharashtra|27|27|Wardha|504|498
+Maharashtra|27|27|Washim|502|499
+Maharashtra|27|27|Yavatmal|510|500
+Manipur|14|14|Bishnupur|275|252
+Manipur|14|14|Chandel|280|253
+Manipur|14|14|Churachandpur|274|254
+Manipur|14|14|Imphal East|278|255
+Manipur|14|14|Imphal West|277|256
+Manipur|14|14|Jiribam|713|713
+Manipur|14|14|Kakching|711|711
+Manipur|14|14|Kamjong|717|717
+Manipur|14|14|Kangpokpi|712|712
+Manipur|14|14|Noney|714|714
+Manipur|14|14|Pherzawl|715|715
+Manipur|14|14|Senapati|272|257
+Manipur|14|14|Tamenglong|273|258
+Manipur|14|14|Tengnoupal|716|716
+Manipur|14|14|Thoubal|276|259
+Manipur|14|14|Ukhrul|279|260
+Meghalaya|17|17|EASTERN WEST KHASI HILLS|760|740
+Meghalaya|17|17|East Garo Hills|294|273
+Meghalaya|17|17|East Jaintia Hills|299|657
+Meghalaya|17|17|East Khasi Hills|298|274
+Meghalaya|17|17|North Garo Hills|653|656
+Meghalaya|17|17|Ri Bhoi|297|276
+Meghalaya|17|17|South Garo Hills|295|277
+Meghalaya|17|17|South West Garo Hills|654|663
+Meghalaya|17|17|South West Khasi Hills|655|658
+Meghalaya|17|17|West Garo Hills|293|278
+Meghalaya|17|17|West Jaintia Hills|652|275
+Meghalaya|17|17|West Khasi Hills|296|279
+Mizoram|15|15|Aizawl|283|261
+Mizoram|15|15|Champhai|284|262
+Mizoram|15|15|Hnahthial|726|726
+Mizoram|15|15|Khawzawl|728|728
+Mizoram|15|15|Kolasib|282|263
+Mizoram|15|15|Lawngtlai|287|264
+Mizoram|15|15|Lunglei|286|265
+Mizoram|15|15|Mamit|281|266
+Mizoram|15|15|Saitual|727|727
+Mizoram|15|15|Serchhip|285|268
+Mizoram|15|15|Siaha|288|267
+Nagaland|13|13|Chumoukedima|742|758
+Nagaland|13|13|Dimapur|265|244
+Nagaland|13|13|Kiphire|269|614
+Nagaland|13|13|Kohima|270|245
+Nagaland|13|13|Longleng|268|615
+Nagaland|13|13|Meluri|788|788
+Nagaland|13|13|Mokokchung|262|246
+Nagaland|13|13|Mon|261|247
+Nagaland|13|13|Niuland|764|764
+Nagaland|13|13|Noklak|736|736
+Nagaland|13|13|Peren|271|613
+Nagaland|13|13|Phek|266|248
+Nagaland|13|13|Shamator|765|765
+Nagaland|13|13|Tseminyu|741|757
+Nagaland|13|13|Tuensang|267|249
+Nagaland|13|13|Wokha|264|250
+Nagaland|13|13|Zunheboto|263|251
+Odisha|21|21|Anugola|384|344
+Odisha|21|21|Balangir|393|345
+Odisha|21|21|Baleshwar|377|346
+Odisha|21|21|Baragada|370|347
+Odisha|21|21|Bhadrak|378|348
+Odisha|21|21|Boudh|391|349
+Odisha|21|21|Debagada|373|351
+Odisha|21|21|Dhenkanal|383|352
+Odisha|21|21|Gajapati|389|353
+Odisha|21|21|Ganjam|388|354
+Odisha|21|21|Jagatsinghapur|380|355
+Odisha|21|21|Jajpur|382|356
+Odisha|21|21|Jharsuguda|371|357
+Odisha|21|21|Kalahandi|395|358
+Odisha|21|21|Kandhamala|390|359
+Odisha|21|21|Kataka|381|350
+Odisha|21|21|Kendrapada|379|360
+Odisha|21|21|Kendujhar|375|361
+Odisha|21|21|Khordha|386|362
+Odisha|21|21|Koraput|398|363
+Odisha|21|21|Malkangiri|399|364
+Odisha|21|21|Mayurbhanj|376|365
+Odisha|21|21|Nabarangpur|397|366
+Odisha|21|21|Nayagada|385|367
+Odisha|21|21|Nuapada|394|368
+Odisha|21|21|Puri|387|369
+Odisha|21|21|Rayagada|396|370
+Odisha|21|21|Sambalpur|372|371
+Odisha|21|21|Subarnapur|392|372
+Odisha|21|21|Sundaragada|374|373
+Puducherry|34|34|Karaikal|637|598
+Puducherry|34|34|Puducherry|635|600
+Punjab|03|3|Amritsar|049|27
+Punjab|03|3|Barnala|054|605
+Punjab|03|3|Bathinda|046|28
+Punjab|03|3|Faridkot|045|29
+Punjab|03|3|Fatehgarh Sahib|040|30
+Punjab|03|3|Fazilka|641|651
+Punjab|03|3|Ferozepur|043|31
+Punjab|03|3|Gurdaspur|035|32
+Punjab|03|3|Hoshiarpur|038|33
+Punjab|03|3|Jalandhar|037|34
+Punjab|03|3|Kapurthala|036|35
+Punjab|03|3|Ludhiana|041|36
+Punjab|03|3|Malerkotla|737|737
+Punjab|03|3|Mansa|047|37
+Punjab|03|3|Moga|042|38
+Punjab|03|3|Pathankot|642|662
+Punjab|03|3|Patiala|048|41
+Punjab|03|3|Rupnagar|051|42
+Punjab|03|3|S.A.S Nagar|052|608
+Punjab|03|3|Sangrur|053|43
+Punjab|03|3|Shahid Bhagat Singh Nagar|039|40
+Punjab|03|3|Sri Muktsar Sahib|044|39
+Punjab|03|3|Tarn Taran|050|609
+Rajasthan|08|8|Ajmer|119|86
+Rajasthan|08|8|Alwar|104|87
+Rajasthan|08|8|Balotra|775|775
+Rajasthan|08|8|Banswara|125|88
+Rajasthan|08|8|Baran|128|89
+Rajasthan|08|8|Barmer|115|90
+Rajasthan|08|8|Beawar|774|774
+Rajasthan|08|8|Bharatpur|105|91
+Rajasthan|08|8|Bhilwara|122|92
+Rajasthan|08|8|Bikaner|101|93
+Rajasthan|08|8|Bundi|121|94
+Rajasthan|08|8|Chittorgarh|126|95
+Rajasthan|08|8|Churu|102|96
+Rajasthan|08|8|Dausa|109|97
+Rajasthan|08|8|Deeg|767|767
+Rajasthan|08|8|Dholpur|106|98
+Rajasthan|08|8|Didwana-Kuchaman|768|768
+Rajasthan|08|8|Dungarpur|124|99
+Rajasthan|08|8|Ganganagar|099|100
+Rajasthan|08|8|Hanumangarh|100|101
+Rajasthan|08|8|Jaipur|110|102
+Rajasthan|08|8|Jaisalmer|114|103
+Rajasthan|08|8|Jalore|116|104
+Rajasthan|08|8|Jhalawar|129|105
+Rajasthan|08|8|Jhunjhunu|103|106
+Rajasthan|08|8|Jodhpur|113|107
+Rajasthan|08|8|Karauli|107|108
+Rajasthan|08|8|Khairthal-Tijara|770|770
+Rajasthan|08|8|Kota|127|109
+Rajasthan|08|8|Kotputli-Behror|782|782
+Rajasthan|08|8|Nagaur|112|110
+Rajasthan|08|8|Pali|118|111
+Rajasthan|08|8|Phalodi|772|772
+Rajasthan|08|8|Pratapgarh|131|629
+Rajasthan|08|8|Rajsamand|123|112
+Rajasthan|08|8|Salumbar|777|777
+Rajasthan|08|8|Sawai Madhopur|108|113
+Rajasthan|08|8|Sikar|111|114
+Rajasthan|08|8|Sirohi|117|115
+Rajasthan|08|8|Tonk|120|116
+Rajasthan|08|8|Udaipur|130|117
+Sikkim|11|11|Gangtok|244|225
+Sikkim|11|11|Gyalshing|242|228
+Sikkim|11|11|Mangan|241|226
+Sikkim|11|11|Namchi|243|227
+Sikkim|11|11|Pakyong|740|741
+Sikkim|11|11|Soreng|762|742
+Tamil Nadu|33|33|Ariyalur|616|610
+Tamil Nadu|33|33|Chengalpattu|730|730
+Tamil Nadu|33|33|Chennai|603|568
+Tamil Nadu|33|33|Coimbatore|632|569
+Tamil Nadu|33|33|Cuddalore|617|570
+Tamil Nadu|33|33|Dharmapuri|630|571
+Tamil Nadu|33|33|Dindigul|612|572
+Tamil Nadu|33|33|Erode|610|573
+Tamil Nadu|33|33|Kallakurichi|729|729
+Tamil Nadu|33|33|Kancheepuram|604|574
+Tamil Nadu|33|33|Kanniyakumari|629|575
+Tamil Nadu|33|33|Karur|613|576
+Tamil Nadu|33|33|Krishnagiri|631|577
+Tamil Nadu|33|33|Madurai|623|578
+Tamil Nadu|33|33|Mayiladuthurai|735|735
+Tamil Nadu|33|33|Nagapattinam|618|579
+Tamil Nadu|33|33|Namakkal|609|580
+Tamil Nadu|33|33|Perambalur|615|581
+Tamil Nadu|33|33|Pudukkottai|621|582
+Tamil Nadu|33|33|Ramanathapuram|626|583
+Tamil Nadu|33|33|Ranipet|731|731
+Tamil Nadu|33|33|Salem|608|584
+Tamil Nadu|33|33|Sivaganga|622|585
+Tamil Nadu|33|33|Tenkasi|733|733
+Tamil Nadu|33|33|Thanjavur|620|586
+Tamil Nadu|33|33|The Nilgiris|611|587
+Tamil Nadu|33|33|Theni|624|588
+Tamil Nadu|33|33|Thiruvallur|602|589
+Tamil Nadu|33|33|Thiruvarur|619|590
+Tamil Nadu|33|33|Thoothukkudi|627|594
+Tamil Nadu|33|33|Tiruchirappalli|614|591
+Tamil Nadu|33|33|Tirunelveli|628|592
+Tamil Nadu|33|33|Tirupathur|732|732
+Tamil Nadu|33|33|Tiruppur|633|634
+Tamil Nadu|33|33|Tiruvannamalai|606|593
+Tamil Nadu|33|33|Vellore|605|595
+Tamil Nadu|33|33|Viluppuram|607|596
+Tamil Nadu|33|33|Virudhunagar|625|597
+Telangana|36|36|Adilabad|532|501
+Telangana|36|36|Bhadradri Kothagudem|676|690
+Telangana|36|36|Hanumakonda|696|686
+Telangana|36|36|Hyderabad|536|507
+Telangana|36|36|JAYASHANKAR BHUPALAPALLY|679|687
+Telangana|36|36|JOGULAMBA GADWAL|680|695
+Telangana|36|36|Jagitial|677|681
+Telangana|36|36|Jangoan|678|689
+Telangana|36|36|Kamareddy|681|685
+Telangana|36|36|Karimnagar|534|508
+Telangana|36|36|Khammam|541|509
+Telangana|36|36|Kumuram Bheem Asifabad|682|699
+Telangana|36|36|MEDCHAL MALKAJGIRI|685|700
+Telangana|36|36|Mahabubabad|683|688
+Telangana|36|36|Mahabubnagar|538|512
+Telangana|36|36|Mancherial|684|684
+Telangana|36|36|Medak|535|513
+Telangana|36|36|Mulugu|724|720
+Telangana|36|36|Nagarkurnool|686|694
+Telangana|36|36|Nalgonda|539|514
+Telangana|36|36|Narayanpet|725|721
+Telangana|36|36|Nirmal|687|680
+Telangana|36|36|Nizamabad|533|516
+Telangana|36|36|Peddapalli|688|682
+Telangana|36|36|RAJANNA SIRCILLA|689|683
+Telangana|36|36|Ranga Reddy|537|518
+Telangana|36|36|Sangareddy|690|691
+Telangana|36|36|Siddipet|691|692
+Telangana|36|36|Suryapet|692|696
+Telangana|36|36|Vikarabad|693|698
+Telangana|36|36|Wanaparthy|694|693
+Telangana|36|36|Warangal|540|522
+Telangana|36|36|YADADRI BHUVANAGIRI|695|697
+The Dadra and Nagar Haveli and Daman and Diu|38|38|Dadra and Nagar Haveli|496|465
+The Dadra and Nagar Haveli and Daman and Diu|38|38|Daman|495|463
+The Dadra and Nagar Haveli and Daman and Diu|38|38|Diu|494|464
+Tripura|16|16|Dhalai|291|269
+Tripura|16|16|Gomati|648|654
+Tripura|16|16|Khowai|649|652
+Tripura|16|16|North Tripura|292|270
+Tripura|16|16|Sepahijala|650|653
+Tripura|16|16|South Tripura|290|271
+Tripura|16|16|Unakoti|651|655
+Tripura|16|16|West Tripura|289|272
+Uttar Pradesh|09|9|Agra|146|118
+Uttar Pradesh|09|9|Aligarh|143|119
+Uttar Pradesh|09|9|Ambedkar Nagar|178|121
+Uttar Pradesh|09|9|Amethi|644|640
+Uttar Pradesh|09|9|Amroha|137|154
+Uttar Pradesh|09|9|Auraiya|162|122
+Uttar Pradesh|09|9|Ayodhya|177|140
+Uttar Pradesh|09|9|Azamgarh|191|123
+Uttar Pradesh|09|9|Baghpat|139|124
+Uttar Pradesh|09|9|Bahraich|180|125
+Uttar Pradesh|09|9|Ballia|193|126
+Uttar Pradesh|09|9|Balrampur|182|127
+Uttar Pradesh|09|9|Banda|170|128
+Uttar Pradesh|09|9|Bara Banki|176|129
+Uttar Pradesh|09|9|Bareilly|150|130
+Uttar Pradesh|09|9|Basti|185|131
+Uttar Pradesh|09|9|Bhadohi|198|179
+Uttar Pradesh|09|9|Bijnor|134|132
+Uttar Pradesh|09|9|Budaun|149|133
+Uttar Pradesh|09|9|Bulandshahr|142|134
+Uttar Pradesh|09|9|Chandauli|196|135
+Uttar Pradesh|09|9|Chitrakoot|171|136
+Uttar Pradesh|09|9|Deoria|190|137
+Uttar Pradesh|09|9|Etah|201|138
+Uttar Pradesh|09|9|Etawah|161|139
+Uttar Pradesh|09|9|Farrukhabad|159|141
+Uttar Pradesh|09|9|Fatehpur|172|142
+Uttar Pradesh|09|9|Firozabad|147|143
+Uttar Pradesh|09|9|Gautam Buddha Nagar|141|144
+Uttar Pradesh|09|9|Ghaziabad|140|145
+Uttar Pradesh|09|9|Ghazipur|195|146
+Uttar Pradesh|09|9|Gonda|183|147
+Uttar Pradesh|09|9|Gorakhpur|188|148
+Uttar Pradesh|09|9|Hamirpur|168|149
+Uttar Pradesh|09|9|Hapur|645|661
+Uttar Pradesh|09|9|Hardoi|155|150
+Uttar Pradesh|09|9|Hathras|144|163
+Uttar Pradesh|09|9|Jalaun|165|151
+Uttar Pradesh|09|9|Jaunpur|194|152
+Uttar Pradesh|09|9|Jhansi|166|153
+Uttar Pradesh|09|9|Kannauj|160|155
+Uttar Pradesh|09|9|Kanpur Dehat|163|156
+Uttar Pradesh|09|9|Kanpur Nagar|164|157
+Uttar Pradesh|09|9|Kasganj|202|633
+Uttar Pradesh|09|9|Kaushambi|174|158
+Uttar Pradesh|09|9|Kheri|153|159
+Uttar Pradesh|09|9|Kushinagar|189|160
+Uttar Pradesh|09|9|Lalitpur|167|161
+Uttar Pradesh|09|9|Lucknow|157|162
+Uttar Pradesh|09|9|Mahoba|169|165
+Uttar Pradesh|09|9|Mahrajganj|187|164
+Uttar Pradesh|09|9|Mainpuri|148|166
+Uttar Pradesh|09|9|Mathura|145|167
+Uttar Pradesh|09|9|Mau|192|168
+Uttar Pradesh|09|9|Meerut|138|169
+Uttar Pradesh|09|9|Mirzapur|199|170
+Uttar Pradesh|09|9|Moradabad|135|171
+Uttar Pradesh|09|9|Muzaffarnagar|133|172
+Uttar Pradesh|09|9|Pilibhit|151|173
+Uttar Pradesh|09|9|Pratapgarh|173|174
+Uttar Pradesh|09|9|Prayagraj|175|120
+Uttar Pradesh|09|9|Rae Bareli|158|175
+Uttar Pradesh|09|9|Rampur|136|176
+Uttar Pradesh|09|9|Saharanpur|132|177
+Uttar Pradesh|09|9|Sambhal|643|659
+Uttar Pradesh|09|9|Sant Kabir Nagar|186|178
+Uttar Pradesh|09|9|Shahjahanpur|152|180
+Uttar Pradesh|09|9|Shamli|646|660
+Uttar Pradesh|09|9|Shrawasti|181|181
+Uttar Pradesh|09|9|Siddharthnagar|184|182
+Uttar Pradesh|09|9|Sitapur|154|183
+Uttar Pradesh|09|9|Sonbhadra|200|184
+Uttar Pradesh|09|9|Sultanpur|179|185
+Uttar Pradesh|09|9|Unnao|156|186
+Uttar Pradesh|09|9|Varanasi|197|187
+Uttarakhand|05|5|Almora|064|45
+Uttarakhand|05|5|Bageshwar|063|46
+Uttarakhand|05|5|Chamoli|057|47
+Uttarakhand|05|5|Champawat|065|48
+Uttarakhand|05|5|Dehradun|060|49
+Uttarakhand|05|5|Haridwar|068|50
+Uttarakhand|05|5|Nainital|066|51
+Uttarakhand|05|5|Pauri Garhwal|061|52
+Uttarakhand|05|5|Pithoragarh|062|53
+Uttarakhand|05|5|Rudraprayag|058|54
+Uttarakhand|05|5|Tehri Garhwal|059|55
+Uttarakhand|05|5|Udham Singh Nagar|067|56
+Uttarakhand|05|5|Uttarkashi|056|57
+West Bengal|19|19|Alipurduar|707|664
+West Bengal|19|19|Bankura|339|305
+West Bengal|19|19|Birbhum|334|307
+West Bengal|19|19|Cooch Behar|329|308
+West Bengal|19|19|Dakshin Dinajpur|331|310
+West Bengal|19|19|Darjeeling|327|309
+West Bengal|19|19|Hooghly|338|312
+West Bengal|19|19|Howrah|341|313
+West Bengal|19|19|Jalpaiguri|328|314
+West Bengal|19|19|Jhargram|708|703
+West Bengal|19|19|Kalimpong|709|702
+West Bengal|19|19|Kolkata|342|315
+West Bengal|19|19|Malda|332|316
+West Bengal|19|19|Murshidabad|333|319
+West Bengal|19|19|Nadia|336|320
+West Bengal|19|19|North 24 Parganas|337|303
+West Bengal|19|19|Paschim Bardhaman|710|704
+West Bengal|19|19|Paschim Medinipur|344|318
+West Bengal|19|19|Purba Bardhaman|335|306
+West Bengal|19|19|Purba Medinipur|345|317
+West Bengal|19|19|Purulia|340|321
+West Bengal|19|19|South 24 Parganas|343|304
+West Bengal|19|19|Uttar Dinajpur|330|311

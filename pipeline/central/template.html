@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India + USA Higher Education Dashboard</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2333;--mute:#646b7d;--line:#e3e6ef;
+--india:#f08a24;--usa:#2f6fe4;--uni:#7b3fe4;--col:#0fa37f;--std:#e8590c;--acc:#e0347a;--shadow:0 2px 10px rgba(30,40,80,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:linear-gradient(110deg,#2f6fe4 0%,#7b3fe4 50%,#e0347a 100%);color:#fff;padding:22px 24px 70px}
+header h1{margin:0;font-size:26px;font-weight:650}
+header p{margin:4px 0 0;opacity:.9}
+main{max-width:1280px;margin:-52px auto 40px;padding:0 18px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:18px}
+.find{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.find input{flex:1 1 280px;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:10px;outline:none}
+.find input:focus{border-color:var(--uni)}
+.find select{font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;background:#fff;max-width:220px}
+.btn{font:inherit;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:600}
+.reset{background:var(--acc);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font-size:13px;font-weight:600}
+.chip.on{color:#fff;border-color:transparent}
+.chip[data-c="India"].on{background:var(--india)}.chip[data-c="USA"].on{background:var(--usa)}.chip[data-c=""].on{background:var(--ink)}
+.chip[data-l="University"].on{background:var(--uni)}.chip[data-l="College"].on{background:var(--col)}.chip[data-l="Standalone"].on{background:var(--std)}
+.active{margin-top:10px;font-size:13px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.kpi{border-radius:14px;padding:18px;color:#fff;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s}
+.kpi:hover{transform:translateY(-2px)}
+.kpi .k{opacity:.9;font-size:13px;font-weight:600}.kpi .v{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums}
+.k-total{background:linear-gradient(135deg,#1d2333,#475077)}.k-india{background:linear-gradient(135deg,#f08a24,#e8590c)}.k-usa{background:linear-gradient(135deg,#2f6fe4,#5a3fe4)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.lvl{border-radius:14px;padding:14px 16px;background:#fff;box-shadow:var(--shadow);border-left:6px solid;cursor:pointer}
+.lvl h3{margin:0 0 2px;font-size:16px}.lvl .n{font-size:22px;font-weight:700}.lvl p{margin:4px 0 0;color:var(--mute);font-size:13px}
+.lvl.University{border-color:var(--uni)}.lvl.College{border-color:var(--col)}.lvl.Standalone{border-color:var(--std)}
+.badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700;color:#fff}
+.badge.University{background:var(--uni)}.badge.College{background:var(--col)}.badge.Standalone{background:var(--std)}
+.flag{display:inline-block;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:700;color:#fff}
+.flag.India{background:var(--india)}.flag.USA{background:var(--usa)}
+h2{margin:0 0 10px;font-size:18px}
+.sub{color:var(--mute);font-size:13px;margin:-6px 0 10px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--line);padding:8px}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td a.nm{color:var(--ink);font-weight:600;text-decoration:none;cursor:pointer}
+td a.nm:hover{color:var(--uni);text-decoration:underline}
+tr:hover td{background:#fafaff}
+.pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px;font-size:13px;color:var(--mute)}
+.pager button{background:#eef0f8;color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(110px,38%) 1fr auto;gap:8px;align-items:center;cursor:pointer;font-size:13px;padding:2px 4px;border-radius:6px}
+.bar:hover{background:#f2f3fa}
+.bar .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tr{background:#eef0f8;border-radius:5px;height:12px;overflow:hidden}.bar .fill{height:100%;border-radius:5px}
+.bar .val{font-variant-numeric:tabular-nums;font-weight:600;min-width:52px;text-align:right}
+.cov td{font-variant-numeric:tabular-nums}
+.pct{display:flex;align-items:center;gap:8px}.pct .tr{width:110px;background:#eef0f8;height:10px;border-radius:5px;overflow:hidden}.pct .fill{height:100%}
+#drawer{position:fixed;top:0;right:0;height:100vh;width:min(460px,100vw);background:#fff;box-shadow:-8px 0 30px rgba(20,30,60,.18);transform:translateX(105%);transition:transform .25s;z-index:20;display:flex;flex-direction:column}
+#drawer.open{transform:none}
+#drawer .top{padding:18px 20px;color:#fff;background:linear-gradient(120deg,#2f6fe4,#7b3fe4)}
+#drawer .top h3{margin:6px 0 2px;font-size:20px}
+#drawer .x{float:right;background:rgba(255,255,255,.2);color:#fff;padding:4px 10px}
+#drawer .body{padding:16px 20px;overflow:auto;flex:1}
+.f{margin-bottom:12px}.f .l{font-size:12px;color:var(--mute);font-weight:600;text-transform:none}.f .v{word-break:break-word}
+.f a{color:var(--usa)}
+.na{color:#a0a6b5;font-style:italic}
+.course{display:inline-block;background:#f1ecff;color:#4b2a99;border-radius:999px;padding:2px 9px;margin:2px;font-size:12px}
+#shade{position:fixed;inset:0;background:rgba(20,25,45,.25);opacity:0;pointer-events:none;transition:opacity .2s;z-index:15}
+#shade.open{opacity:1;pointer-events:auto}
+#loading{padding:40px;text-align:center;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:12px;padding:10px 0 30px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>India + USA Higher Education Dashboard</h1>
+  <p>Universities, colleges and standalone institutions in one place. Click anything to filter; click a name for full details.</p>
+</header>
+<main>
+  <section class="card" aria-label="Find an institution">
+    <h2>Find an institution</h2>
+    <div class="find">
+      <input id="q" type="search" placeholder="Search by name, city, state or email…" aria-label="Search">
+      <select id="state" aria-label="State"><option value="">All states</option></select>
+      <select id="type" aria-label="Institution type"><option value="">All types</option></select>
+      <button class="btn reset" id="reset">Reset</button>
+    </div>
+    <div class="chips" id="cchips">
+      <span class="chip on" data-c="">Both countries</span><span class="chip" data-c="India">India</span><span class="chip" data-c="USA">USA</span>
+      <span style="width:12px"></span>
+      <span class="chip" data-l="University">University</span><span class="chip" data-l="College">College</span><span class="chip" data-l="Standalone">Standalone</span>
+    </div>
+    <div class="active" id="active"></div>
+  </section>
+
+  <section class="kpis" aria-label="Totals">
+    <div class="kpi k-total" data-c=""><div class="k">Total institutions</div><div class="v" id="k-total">—</div></div>
+    <div class="kpi k-india" data-c="India"><div class="k">India</div><div class="v" id="k-india">—</div></div>
+    <div class="kpi k-usa" data-c="USA"><div class="k">USA</div><div class="v" id="k-usa">—</div></div>
+  </section>
+
+  <section class="levels" aria-label="Levels">
+    <div class="lvl University" data-l="University"><h3><span class="badge University">University</span></h3><div class="n" id="n-University">—</div><p>Grants master's or doctoral degrees (India: AISHE universities; USA: schools awarding graduate degrees).</p></div>
+    <div class="lvl College" data-l="College"><h3><span class="badge College">College</span></h3><div class="n" id="n-College">—</div><p>Grants bachelor's or associate degrees; in India usually affiliated to a university.</p></div>
+    <div class="lvl Standalone" data-l="Standalone"><h3><span class="badge Standalone">Standalone</span></h3><div class="n" id="n-Standalone">—</div><p>Diploma or certificate institutions not under a university (polytechnics, nursing, trade and beauty schools).</p></div>
+  </section>
+
+  <section class="card" id="results">
+    <h2 id="rtitle">Institutions</h2>
+    <div id="loading">Loading 76,000+ institutions…</div>
+    <div style="overflow-x:auto"><table id="tbl" hidden>
+      <thead><tr><th>Institution</th><th>Level</th><th>Type</th><th>Affiliated to</th><th>State</th><th>Students</th></tr></thead>
+      <tbody></tbody></table></div>
+    <div class="pager" id="pager"></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h2>Institutions by state</h2><p class="sub">Top 15 for the current filters. Click a bar to filter.</p><div class="bars" id="b-state"></div></div>
+    <div class="card"><h2>Institutions by type</h2><p class="sub">Top 12 for the current filters. Click a bar to filter.</p><div class="bars" id="b-type"></div></div>
+  </section>
+
+  <section class="card cov">
+    <h2>How complete the data is</h2>
+    <p class="sub">Share of institutions (current filters) with a verified value. Missing values show as "Not Publicly Available" and are never guessed.</p>
+    <table><thead><tr><th>Field</th><th>Filled</th><th>Share</th></tr></thead><tbody id="cov"></tbody></table>
+  </section>
+  <footer>Sources: India — AISHE directory, official institution websites, NIRF data files; USA — IPEDS (NCES) 2024 and official school websites. Data as of November 2026.</footer>
+</main>
+
+<div id="shade"></div>
+<aside id="drawer" aria-label="Institution details">
+  <div class="top"><button class="btn x" id="close">Close ✕</button><div id="d-badges"></div><h3 id="d-name"></h3><div id="d-loc" style="opacity:.9"></div></div>
+  <div class="body" id="d-body"></div>
+</aside>
+
+<script type="application/octet-stream" id="payload">__PAYLOAD__</script>
+<script>
+(async () => {
+  const fmt = (n) => n.toLocaleString('en-US');
+  const b64 = document.getElementById('payload').textContent.trim();
+  const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const txt = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  const P = JSON.parse(txt); const D = P.dicts, C = P.cols, N = P.n;
+  const get = (i, f) => (D[f] ? D[f][C[f][i]] : C[f][i]) || '';
+  const S = {q: '', c: '', l: '', st: '', ty: '', uni: '', sys: '', page: 0};
+  const byCode = new Map(); const kids = new Map(); const sysOf = new Array(N); const sysKids = new Map();
+  for (let i = 0; i < N; i++) {
+    byCode.set(C.Code[i], i);
+    const u = C.Uni[i]; if (u) { if (!kids.has(u)) kids.set(u, []); kids.get(u).push(i); }
+    const m = /Part of ([^;]+)/.exec(get(i, 'Affiliation')); sysOf[i] = m ? m[1].trim() : '';
+    if (sysOf[i]) { if (!sysKids.has(sysOf[i])) sysKids.set(sysOf[i], []); sysKids.get(sysOf[i]).push(i); }
+  }
+  const uniName = (code) => (byCode.has(code) ? C.Institution[byCode.get(code)] : '');
+  const PER = 50;
+  const lower = new Array(N);
+  const ALIAS = {bangalore: 'bengaluru', bombay: 'mumbai', madras: 'chennai', calcutta: 'kolkata', poona: 'pune', mysore: 'mysuru', mangalore: 'mangaluru', trivandrum: 'thiruvananthapuram', calicut: 'kozhikode', baroda: 'vadodara', univ: 'university', inst: 'institute', edu: 'education', govt: 'government', engg: 'engineering'};
+  const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/([tdbkgpcs])h/g, '$1').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/aa/g, 'a').replace(/y/g, 'i');
+  for (let i = 0; i < N; i++) lower[i] = ' ' + norm(C.Institution[i] + ' ' + get(i, 'City') + ' ' + get(i, 'State') + ' ' + get(i, 'Type') + ' ' + C.Email[i] + ' ' + C.Address[i]);
+  const qWords = (q) => q.split(/\s+/).filter(Boolean).map((w) => norm(ALIAS[w] || w).trim()).filter(Boolean);
+  const $ = (id) => document.getElementById(id);
+  let rows = [];
+
+  // search: every word may appear anywhere, in any order, with spelling variants (Sathya/Satya, Bangalore/Bengaluru).
+  // Institutions matching all words come first; if none do, those missing just one word are shown.
+  function filter(skip) {
+    const words = qWords(S.q);
+    const byScore = [];
+    for (let i = 0; i < N; i++) {
+      if (S.c && get(i, 'Country') !== S.c) continue;
+      if (S.l && skip !== 'l' && get(i, 'Level') !== S.l) continue;
+      if (S.st && skip !== 'st' && get(i, 'State') !== S.st) continue;
+      if (S.ty && skip !== 'ty' && get(i, 'Type') !== S.ty) continue;
+      if (S.uni && C.Uni[i] !== S.uni) continue;
+      if (S.sys && sysOf[i] !== S.sys) continue;
+      if (!words.length) { byScore.push([i, 0]); continue; }
+      let k = 0; for (const w of words) if (lower[i].includes(' ' + w)) k++;
+      if (k >= Math.max(1, words.length - 1)) byScore.push([i, k]);
+    }
+    if (!words.length) return byScore.map((x) => x[0]);
+    const all = byScore.filter((x) => x[1] === words.length);
+    S.partial = !all.length && byScore.length > 0;
+    return (all.length ? all : byScore).map((x) => x[0]);
+  }
+  function countBy(idx, f) { const m = new Map(); for (const i of idx) { const k = get(i, f); m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); }
+
+  function bars(el, data, color, onClick, active) {
+    el.replaceChildren();
+    const max = data.length ? data[0][1] : 1;
+    for (const [k, v] of data) {
+      const r = document.createElement('div'); r.className = 'bar'; r.title = 'Filter by ' + k;
+      if (active === k) r.style.background = '#efeaff';
+      r.innerHTML = '<div class="lab"></div><div class="tr"><div class="fill"></div></div><div class="val"></div>';
+      r.querySelector('.lab').textContent = k || '(not stated)';
+      const f = r.querySelector('.fill'); f.style.width = (100 * v / max) + '%'; f.style.background = color;
+      r.querySelector('.val').textContent = fmt(v);
+      r.onclick = () => onClick(k);
+      el.append(r);
+    }
+  }
+
+  function render() {
+    rows = filter();
+    // KPIs (whole dataset by country, other filters applied except country)
+    const saveC = S.c; S.c = ''; const all = filter(); S.c = saveC;
+    const byC = Object.fromEntries(countBy(all, 'Country'));
+    $('k-total').textContent = fmt(all.length); $('k-india').textContent = fmt(byC.India || 0); $('k-usa').textContent = fmt(byC.USA || 0);
+    const byL = Object.fromEntries(countBy(filter('l'), 'Level'));
+    for (const l of ['University', 'College', 'Standalone']) $('n-' + l).textContent = fmt(byL[l] || 0);
+    // chips
+    document.querySelectorAll('.chip[data-c]').forEach((c) => c.classList.toggle('on', c.dataset.c === S.c));
+    document.querySelectorAll('.chip[data-l]').forEach((c) => c.classList.toggle('on', c.dataset.l === S.l));
+    // selects
+    const stOpts = countBy(filter('st'), 'State').map((x) => x[0]).sort();
+    fillSel($('state'), 'All states', stOpts, S.st);
+    const tyOpts = countBy(filter('ty'), 'Type').map((x) => x[0]).sort();
+    fillSel($('type'), 'All types', tyOpts, S.ty);
+    // active filters text
+    const parts = [S.c, S.l, S.st, S.ty, S.uni && 'Colleges affiliated to ' + uniName(S.uni), S.sys && 'Part of ' + S.sys, S.q && `"${S.q}"`].filter(Boolean);
+    $('active').textContent = parts.length ? 'Filters: ' + parts.join(' · ') : 'No filters: showing everything.';
+    $('rtitle').textContent = `${fmt(rows.length)} institutions` + (S.q && S.partial ? ' (no exact match: showing close matches)' : '');
+    // charts
+    bars($('b-state'), countBy(rows, 'State').slice(0, 15), S.c === 'USA' ? 'var(--usa)' : 'var(--india)', (k) => set({st: S.st === k ? '' : k}, true), S.st);
+    bars($('b-type'), countBy(rows, 'Type').slice(0, 12), 'var(--col)', (k) => set({ty: S.ty === k ? '' : k}, true), S.ty);
+    coverage(); table();
+  }
+  function fillSel(sel, first, opts, val) { sel.replaceChildren(new Option(first, ''), ...opts.map((o) => new Option(o, o))); sel.value = val; }
+  function table() {
+    const tb = $('tbl').querySelector('tbody'); tb.replaceChildren();
+    const pages = Math.max(1, Math.ceil(rows.length / PER)); if (S.page >= pages) S.page = 0;
+    for (const i of rows.slice(S.page * PER, S.page * PER + PER)) {
+      const tr = document.createElement('tr');
+      const lv = get(i, 'Level');
+      tr.innerHTML = '<td><a class="nm"></a> <span class="flag"></span></td><td><span class="badge"></span></td><td></td><td></td><td></td><td></td>';
+      const a = tr.querySelector('a'); a.textContent = C.Institution[i]; a.onclick = () => open(i);
+      const fl = tr.querySelector('.flag'); fl.textContent = get(i, 'Country'); fl.classList.add(get(i, 'Country'));
+      const b = tr.querySelector('.badge'); b.textContent = lv; b.classList.add(lv);
+      tr.children[2].textContent = get(i, 'Type');
+      const pu = C.Uni[i] ? byCode.get(C.Uni[i]) : (sysOf[i] ? null : undefined);
+      if (C.Uni[i] && pu != null) { const a2 = document.createElement('a'); a2.className = 'nm'; a2.style.fontWeight = '400'; a2.textContent = C.Institution[pu]; a2.onclick = () => open(pu); tr.children[3].append(a2); }
+      else tr.children[3].textContent = sysOf[i] || (lv === 'University' ? '— (is a university)' : lv === 'Standalone' && get(i, 'Country') === 'India' ? 'Not affiliated (standalone)' : '—');
+      tr.children[4].textContent = get(i, 'State'); tr.children[5].textContent = C.Enrollment[i] || '—';
+      tb.append(tr);
+    }
+    const pg = $('pager'); pg.replaceChildren();
+    const info = document.createElement('span'); info.textContent = rows.length ? `Page ${S.page + 1} of ${fmt(pages)}` : 'No institutions match. Try Reset.';
+    const prev = document.createElement('button'); prev.className = 'btn'; prev.textContent = '‹ Previous'; prev.disabled = S.page === 0; prev.onclick = () => { S.page--; table(); };
+    const next = document.createElement('button'); next.className = 'btn'; next.textContent = 'Next ›'; next.disabled = S.page >= pages - 1; next.onclick = () => { S.page++; table(); };
+    pg.append(info, prev, next);
+  }
+  const FIELDS = [['Official name', 'Institution'], ['Affiliation', 'Affiliation'], ['Address', 'Address'], ['Phone', 'Phone'], ['Email', 'Email'], ['Website', 'Website'], ['Head of institution', 'Head'], ['Student enrollment', 'Enrollment'], ['Level', 'Level'], ['Type', 'Type'], ['Courses', 'Courses']];
+  function coverage() {
+    const tb = $('cov'); tb.replaceChildren(); const n = rows.length || 1;
+    for (const [lab, f] of FIELDS) {
+      let k = 0; for (const i of rows) if (get(i, f)) k++;
+      const p = Math.round(1000 * k / n) / 10;
+      const tr = document.createElement('tr');
+      tr.innerHTML = '<td></td><td></td><td><div class="pct"><div class="tr"><div class="fill"></div></div><span></span></div></td>';
+      tr.children[0].textContent = lab; tr.children[1].textContent = fmt(k);
+      const fill = tr.querySelector('.fill'); fill.style.width = p + '%'; fill.style.background = p >= 90 ? 'var(--col)' : p >= 50 ? 'var(--india)' : 'var(--acc)';
+      tr.querySelector('span').textContent = rows.length ? p + '%' : '—';
+      tb.append(tr);
+    }
+  }
+  function set(ch, scroll) { Object.assign(S, ch, {page: 0}); render(); if (scroll) $('results').scrollIntoView({behavior: 'smooth', block: 'start'}); }
+
+  // drawer
+  function field(lab, v, kind) {
+    const w = document.createElement('div'); w.className = 'f';
+    const l = document.createElement('div'); l.className = 'l'; l.textContent = lab;
+    const d = document.createElement('div'); d.className = 'v';
+    if (!v) { d.textContent = 'Not Publicly Available'; d.className = 'v na'; }
+    else if (kind === 'mail') v.split(';').map((e) => e.trim()).filter(Boolean).forEach((e, j) => { if (j) d.append(', '); const a = document.createElement('a'); a.href = 'mailto:' + e; a.textContent = e; d.append(a); });
+    else if (kind === 'tel') v.split(';').map((e) => e.trim()).filter(Boolean).forEach((e, j) => { if (j) d.append(', '); const a = document.createElement('a'); a.href = 'tel:' + e.replace(/[^\d+]/g, ''); a.textContent = e; d.append(a); });
+    else if (kind === 'web' && /^https?:\/\//i.test(v)) { const a = document.createElement('a'); a.href = v; a.target = '_blank'; a.rel = 'noopener'; a.textContent = v; d.append(a); }
+    else if (kind === 'courses') v.split(/;\s*/).filter(Boolean).forEach((c) => { const s = document.createElement('span'); s.className = 'course'; s.textContent = c; d.append(s); });
+    else d.textContent = v;
+    w.append(l, d); return w;
+  }
+  function open(i) {
+    const lv = get(i, 'Level'), co = get(i, 'Country');
+    $('d-badges').innerHTML = '';
+    const b1 = document.createElement('span'); b1.className = 'badge ' + lv; b1.textContent = lv;
+    const b2 = document.createElement('span'); b2.className = 'flag ' + co; b2.textContent = co; b2.style.marginLeft = '6px';
+    $('d-badges').append(b1, b2);
+    $('d-name').textContent = C.Institution[i];
+    $('d-loc').textContent = [get(i, 'City'), get(i, 'State'), co].filter(Boolean).join(', ');
+    const body = $('d-body'); body.replaceChildren(
+      field('Level of education', lv + (lv === 'University' ? ' (grants master\'s or doctoral degrees)' : lv === 'College' ? ' (grants bachelor\'s or associate degrees)' : ' (diploma or certificate institution)')),
+      field('Institution type', get(i, 'Type')), affField(i), field('Address', C.Address[i]),
+      field('Email', C.Email[i], 'mail'), field('Phone', C.Phone[i], 'tel'), field('Website', C.Website[i], 'web'),
+      field('Head of the institution', C.Head[i]), field('Total student enrollment', C.Enrollment[i]), field('Courses and programs offered', get(i, 'Courses'), 'courses'));
+    const kl = kids.get(C.Code[i]);
+    if (kl && kl.length) body.append(memberList(`Colleges affiliated to this university (${fmt(kl.length)})`, kl, () => { set({uni: C.Code[i], q: '', c: '', l: '', st: '', ty: '', sys: ''}, true); $('q').value = ''; close(); }));
+    else if (sysOf[i]) { const sl = sysKids.get(sysOf[i]).filter((x) => x !== i); if (sl.length) body.append(memberList(`Other institutions in ${sysOf[i]} (${fmt(sl.length)})`, sl, () => { set({sys: sysOf[i], q: '', c: '', l: '', st: '', ty: '', uni: ''}, true); $('q').value = ''; close(); })); }
+    $('drawer').classList.add('open'); $('shade').classList.add('open'); body.scrollTop = 0;
+  }
+  function affField(i) {
+    const w = document.createElement('div'); w.className = 'f';
+    const l = document.createElement('div'); l.className = 'l'; l.textContent = 'Affiliation';
+    const d = document.createElement('div'); d.className = 'v';
+    const lv = get(i, 'Level'), u = C.Uni[i];
+    if (u && byCode.has(u)) { d.append('Affiliated to '); const a = document.createElement('a'); a.href = '#'; a.textContent = uniName(u); a.onclick = (e) => { e.preventDefault(); open(byCode.get(u)); }; d.append(a); }
+    else if (get(i, 'Country') === 'India' && lv === 'University') { const n = (kids.get(C.Code[i]) || []).length; d.textContent = get(i, 'Type') + (n ? ` — affiliating university with ${fmt(n)} colleges (list below)` : ' — no affiliated colleges listed'); }
+    else d.textContent = get(i, 'Affiliation') || 'Not Publicly Available';
+    w.append(l, d); return w;
+  }
+  function memberList(title, list, showAll) {
+    const w = document.createElement('div'); w.className = 'f';
+    const l = document.createElement('div'); l.className = 'l'; l.textContent = title;
+    const inp = document.createElement('input'); inp.type = 'search'; inp.placeholder = 'Search in this list…'; inp.style.cssText = 'width:100%;font:inherit;padding:7px 10px;border:2px solid var(--line);border-radius:8px;margin:6px 0';
+    const btn = document.createElement('button'); btn.className = 'btn'; btn.style.cssText = 'background:#efeaff;color:#4b2a99;margin-bottom:6px'; btn.textContent = 'Show all in the main list'; btn.onclick = showAll;
+    const ul = document.createElement('div'); ul.style.cssText = 'max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:8px';
+    const sorted = list.slice().sort((a, b) => C.Institution[a].localeCompare(C.Institution[b]));
+    const draw = () => {
+      const q = inp.value.trim().toLowerCase(); ul.replaceChildren();
+      const m = sorted.filter((x) => !q || (C.Institution[x] + ' ' + get(x, 'City')).toLowerCase().includes(q));
+      for (const x of m.slice(0, 300)) {
+        const r = document.createElement('div'); r.style.cssText = 'padding:6px 10px;border-bottom:1px solid var(--line);cursor:pointer';
+        const a = document.createElement('a'); a.className = 'nm'; a.textContent = C.Institution[x]; a.style.color = 'var(--ink)';
+        const c = document.createElement('div'); c.className = 'na'; c.style.fontStyle = 'normal'; c.style.fontSize = '12px'; c.textContent = [get(x, 'City'), get(x, 'State')].filter(Boolean).join(', ');
+        r.append(a, c); r.onclick = () => open(x); ul.append(r);
+      }
+      if (m.length > 300) { const more = document.createElement('div'); more.className = 'na'; more.style.padding = '6px 10px'; more.textContent = `…and ${fmt(m.length - 300)} more. Search above or use "Show all in the main list".`; ul.append(more); }
+    };
+    inp.oninput = draw; draw();
+    w.append(l, inp, btn, ul); return w;
+  }
+  const close = () => { $('drawer').classList.remove('open'); $('shade').classList.remove('open'); };
+  $('close').onclick = close; $('shade').onclick = close; document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+
+  // controls
+  let t; $('q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => set({q: e.target.value.trim().toLowerCase()}), 200); });
+  $('state').onchange = (e) => set({st: e.target.value});
+  $('type').onchange = (e) => set({ty: e.target.value});
+  document.querySelectorAll('[data-c]').forEach((el) => el.addEventListener('click', () => set({c: el.dataset.c, st: '', ty: ''}, el.classList.contains('kpi'))));
+  document.querySelectorAll('[data-l]').forEach((el) => el.addEventListener('click', () => set({l: S.l === el.dataset.l ? '' : el.dataset.l}, el.classList.contains('lvl'))));
+  $('reset').onclick = () => { $('q').value = ''; set({q: '', c: '', l: '', st: '', ty: '', uni: '', sys: ''}); close(); };
+  $('loading').remove(); $('tbl').hidden = false;
+  render();
+})();
+</script>
+</body>
+</html>
