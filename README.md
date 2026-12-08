@@ -4,6 +4,8 @@
 
 **Live dashboard:** [open the dashboard](https://arige2.github.io/higher-education-india-usa/gold/India_USA_Higher_Education_Dashboard.html)
 
+![Dashboard](dashboard.png)
+
 One clean dataset of **76,618 higher-education institutions** (72,876 in India, 3,742 in the USA),
 11 fields each, built in a bronze → silver → gold layout, plus an **MCP server** that lets Claude
 answer questions about it and an **offline HTML dashboard**.
