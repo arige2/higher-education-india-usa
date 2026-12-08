@@ -1,5 +1,7 @@
 # Higher education institutions: India + USA
 
+![CI](https://github.com/arige2/higher-education-india-usa/actions/workflows/ci.yml/badge.svg)
+
 One clean dataset of **76,618 higher-education institutions** (72,876 in India, 3,742 in the USA),
 11 fields each, built in a bronze → silver → gold layout, plus an **MCP server** that lets Claude
 answer questions about it and an **offline HTML dashboard**.
@@ -17,6 +19,31 @@ make test      # 10 data-quality tests + 110 MCP server tests
 
 (No `make`? Run `python3 pipeline/build.py`, `python3 pipeline/build.py --check`,
 `python3 -m unittest discover tests`.)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[AISHE, NIRF, IPEDS<br/>+ official websites] --> B[Bronze<br/>raw files]
+  B --> C[Silver<br/>cleaned and validated]
+  C --> D[Gold<br/>76,618 institutions]
+  D --> E[HTML dashboard]
+  D --> F[MCP server for Claude]
+  D --> G[Summary tables]
+```
+
+## Results
+
+| | India | USA |
+|---|---|---|
+| Institutions | 72,876 | 3,742 (2,086 removed, with reasons) |
+| Website | 86.7% | 100% |
+| Phone | 34.1% | 100% |
+| Email | 31.7% | 82.0% |
+| Enrollment | 1,223 institutions (NIRF and official sources) | 100% |
+
+- One command rebuilds everything (`make build`), and `make check` proves the rebuild is identical.
+- 120 automated tests: 10 data-quality tests plus 110 MCP server tests.
 
 ## Layout
 
